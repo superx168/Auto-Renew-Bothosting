@@ -10,7 +10,7 @@ PASSWORD      = os.environ.get("PASSWORD") or ""        # 主用密码登录方�
 TG_CHAT_ID    = os.environ.get("TG_CHAT_ID") or ""      # TG chat id,不填写不通知，需和bot token一起填写生效
 TG_BOT_TOKEN  = os.environ.get("TG_BOT_TOKEN") or ""    # TG bot token 
 
-BASE_URL = "https://bot-hosting.net"
+BASE_URL = "https://bot-hosting.net/login?error=disconnect&redirect=/dash/billings"
 
 if not (EMAIL and PASSWORD):
     print("ℹ️ 未配置 EMAIL 和 PASSWORD,脚本终止。")
